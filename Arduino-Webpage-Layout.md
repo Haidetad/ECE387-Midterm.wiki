@@ -1,3 +1,3 @@
 ![](https://github.com/Haidetad/ECE387-Midterm/blob/master/Images/Arduino_webpage.JPG)
 
-Webpage created at the IP address created in the code
+Webpage set at the IP address picked in the code
