@@ -1,2 +1,2 @@
-![](https://github.com/Haidetad/Images/blob/master/387%20_Midterm_schematic.JPG)
+![](https://github.com/Haidetad/ECE387-Midterm/blob/master/Images/schematic1.JPG)
       
