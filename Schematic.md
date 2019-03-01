@@ -1,1 +1,3 @@
-Ethernet Shield Web Client Controlled Schematic
+
+        Images/387 _Midterm_schematic.JPG
+      
