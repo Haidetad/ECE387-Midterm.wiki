@@ -1,1 +1,1 @@
-Welcome to the ECE387-Midterm wiki!
+[Arduino Ethernet Shield Specs](https://store.arduino.cc/usa/arduino-ethernet-shield-2)
